@@ -1,0 +1,3 @@
+# Cursor Project Rules
+
+WIP.
